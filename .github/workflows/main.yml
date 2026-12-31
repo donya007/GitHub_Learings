@@ -20,10 +20,10 @@ jobs:
           auth-type: SERVICE_PRINCIPAL
           creds: |
             {
-              "client-id": 64fa14b3-51b2-47ca-95c7-fb31b8b91997
-              "client-secret": buX8Q~AQN.gO_u6fxH5TahZTxAPwqxSRzheKlcWy
-              "tenant-id": 349cfe6a-77b7-480f-96aa-a82e91cdc713
-              "subscription-id": 2ad9dc6e-55dc-4d7d-9f79-967ae6cff4d5
+              "client-id": "64fa14b3-51b2-47ca-95c7-fb31b8b91997"
+              "client-secret": "buX8Q~AQN.gO_u6fxH5TahZTxAPwqxSRzheKlcWy"
+              "tenant-id": "349cfe6a-77b7-480f-96aa-a82e91cdc713"
+              "subscription-id": "2ad9dc6e-55dc-4d7d-9f79-967ae6cff4d5"
             }
 
       # - name: Azure login
