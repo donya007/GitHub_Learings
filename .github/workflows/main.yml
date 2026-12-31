@@ -2,6 +2,11 @@ name: Ezaz Github_Action Pipeline 31.12.2026
 
 on: workflow_dispatch
 
+permissions: 
+  contents: read
+  id-token: write
+
+
 jobs:
   job1:
     runs-on: ubuntu-22.04
