@@ -1,4 +1,4 @@
-name: Ezaz Github_Action Pipeline 31.12.2026
+# name: Ezaz Github_Action Pipeline 31.12.2026
 
 on: workflow_dispatch
 
@@ -17,9 +17,16 @@ jobs:
       - name: Azure login
         uses: azure/login@v3
         with:
-          client-id: ${{ secrets.AZURE_CLIENT_ID }}
-          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
-          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+          client-id: 64fa14b3-51b2-47ca-95c7-fb31b8b91997
+          tenant-id: 349cfe6a-77b7-480f-96aa-a82e91cdc713
+          subscription-id: 2ad9dc6e-55dc-4d7d-9f79-967ae6cff4d5
+
+      # - name: Azure login
+      #   uses: azure/login@v3
+      #   with:
+      #     client-id: ${{ secrets.AZURE_CLIENT_ID }}
+      #     tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+      #     subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
 
       - name: Azure CLI script
         uses: azure/cli@v2
