@@ -6,7 +6,6 @@ permissions:
   contents: read
   id-token: write
 
-
 jobs:
   job1:
     runs-on: ubuntu-22.04
@@ -20,9 +19,6 @@ jobs:
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
           subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
           client-id: ${{ vars.AZURE_CLIENT_ID }}
-          mask-client-id: false
-
-
 
       - name: Azure CLI script
         uses: azure/cli@v2
