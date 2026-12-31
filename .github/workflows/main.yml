@@ -1,21 +1,14 @@
-name: Ezaz GitHub Action CI Pipeline-6.7.2026
+name: Ezaz Github_Action Pipeline 31.12.2026
 
-# on: [push]
-on:
-  workflow_dispatch:
+on: workflow_dispatch
 
-
-permissions:
-  id-token: write
-  contents: read
-  
 jobs:
-  Test-job-1:
-    runs-on: ubuntu-latest
+  job1:
+    runs-on: ubuntu-22.04
     steps:
-      - name: Checkout the code
-        uses: actions/checkout@v4
-      
+      - name: Code Checkout
+        uses: actions/checkout@v7
+
       - name: Azure login
         uses: azure/login@v3
         with:
@@ -23,28 +16,9 @@ jobs:
           tenant-id: ${{ secrets.AZURE_TENANT_ID }}
           subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
 
-      - name: linux commands
-        run: |
-          pwd
-          whoami
-          touch nasha.txt
-          ls
-
       - name: Azure CLI script
         uses: azure/cli@v2
         with:
           azcliversion: latest
           inlineScript: |
             az account show
-
-      - name: Setup Terraform
-        uses: hashicorp/setup-terraform@v3
-
-      - name: Terraform Commands
-        run: |
-          cd environments/dev
-          terraform init
-          terraform validate
-          terraform plan
-          terraform apply --auto-approve
-  
